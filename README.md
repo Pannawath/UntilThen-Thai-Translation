@@ -2,11 +2,11 @@
 
 # Until Then - ม็อดภาษาไทย
 
-[![Version](https://img.shields.io/badge/version-v2.0.3-blue.svg?style=flat-square)](https://github.com/phkprachkung/UntilThen-Thai-Translation/releases)
+[![Version](https://img.shields.io/badge/version-v2.2.0-blue.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation/releases)
 [![Progress](https://img.shields.io/badge/main%20story-เกลาแล้ว%2020%25-orange.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation)
-[![DLC Progress](https://img.shields.io/badge/DLC-100%25-brightgreen.svg?style=flat-square)](https://github.com/phkprachkung/UntilThen-Thai-Translation)
+[![DLC Progress](https://img.shields.io/badge/DLC-100%25-brightgreen.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation)
 [![Platform](https://img.shields.io/badge/platform-Steam%20(PC)-lightgrey.svg?style=flat-square)](https://store.steampowered.com/app/1574820/Until_Then/)
-[![Downloads](https://img.shields.io/github/downloads/phkprachkung/UntilThen-Thai-Translation/total?color=blueviolet&style=flat-square)](https://github.com/phkprachkung/UntilThen-Thai-Translation/releases)
+[![Downloads](https://img.shields.io/github/downloads/Pannawath/UntilThen-Thai-Translation/total?color=blueviolet&style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation/releases)
 
 โปรเจกต์แปลภาษาไทยสำหรับเกม **Until Then** บน PC (Steam)
 
@@ -27,6 +27,11 @@
 * **ฟอนต์ภาษาไทย:** 100% (ใช้ Prompt ในบทสนทนา และ FC Iconic ในหน้าเมนู สระไม่ลอย)
 
 ---
+
+### มีอะไรใหม่ใน v2.2.0
+* ปรับการตัดบรรทัดในบทสนทนา ความคิด และตัวเลือก แก้จุดที่เกมค้างและเกลาข้อความในแชต
+* เพิ่มตัวติดตั้งสำหรับ Windows ที่สำรองและตรวจสอบไฟล์เกมก่อนสลับไฟล์ พร้อมตัวเลือกแสดงสถานะ Discord
+* รองรับเกม Steam บิลด์ 23785927 ดูรายละเอียดและขอบเขตการทดสอบใน [บันทึกการอัปเดต v2.2.0](https://github.com/Pannawath/UntilThen-Thai-Translation/releases/tag/v2.2.0)
 
 ### มีอะไรใหม่ใน v2.0.3
 * **แก้ไขบั๊กหน้าจอแอปโทรศัพท์ Geddit (บทที่ 3 ฉากที่ 1 / โรงอาหารโรงพยาบาล):**
@@ -102,9 +107,9 @@
 </div>
 <br>
 
-1. ดาวน์โหลดไฟล์ `UntilThen_ThaiMod.exe` จากหน้า [Releases](https://github.com/phkprachkung/UntilThen-Thai-Translation/releases)
+1. ดาวน์โหลดไฟล์ `UntilThen_ThaiMod.exe` จากหน้า [Releases](https://github.com/Pannawath/UntilThen-Thai-Translation/releases)
 2. ดับเบิ้ลคลิกเปิดโปรแกรมติดตั้ง (โปรแกรมจะค้นหาโฟลเดอร์เกมใน Steam ให้อัตโนมัติ หรือกดปุ่ม **BROWSE** หากติดตั้งไว้ที่อื่น)
-3. กดปุ่ม **INSTALL MOD** รอระบบติดตั้งสักครู่
+3. ปิดเกมแล้วกด **INSTALL MOD** เพื่อติดตั้ง หรือ **UPDATE MOD** เพื่ออัปเดต เลือกการแสดงสถานะ Discord แล้วยืนยัน รอจนระบบตรวจสอบเสร็จ
 4. เข้าเล่นเกมภาษาไทยผ่าน Steam ได้ทันที
 
 *(หากต้องการเอาตัวม็อดออกและคืนค่าเกมเดิม ให้เปิดโปรแกรมนี้แล้วกด **UNINSTALL MOD**)*
@@ -144,7 +149,7 @@
 
 ## แจ้งปัญหา / ช่องทางติดต่อ
 
-* **แจ้งคำผิดหรือบั๊ก:** [GitHub Issues](https://github.com/phkprachkung/UntilThen-Thai-Translation/issues)
+* **แจ้งคำผิดหรือบั๊ก:** [GitHub Issues](https://github.com/Pannawath/UntilThen-Thai-Translation/issues)
 * **Discord ชุมชนผู้เล่น:** [เข้าร่วม Until Then Thai Mod Community](https://discord.gg/hDjNCPaCmu)
 
 ---
