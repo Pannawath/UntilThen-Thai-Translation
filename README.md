@@ -2,7 +2,7 @@
 
 # Until Then - ม็อดภาษาไทย
 
-[![Version](https://img.shields.io/badge/version-v2.2.0-blue.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation/releases)
+[![Version](https://img.shields.io/badge/version-v2.2.2-blue.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation/releases)
 [![Progress](https://img.shields.io/badge/main%20story-เกลาแล้ว%2020%25-orange.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation)
 [![DLC Progress](https://img.shields.io/badge/DLC-100%25-brightgreen.svg?style=flat-square)](https://github.com/Pannawath/UntilThen-Thai-Translation)
 [![Platform](https://img.shields.io/badge/platform-Steam%20(PC)-lightgrey.svg?style=flat-square)](https://store.steampowered.com/app/1574820/Until_Then/)
@@ -27,6 +27,12 @@
 * **ฟอนต์ภาษาไทย:** 100% (ใช้ Prompt ในบทสนทนา และ FC Iconic ในหน้าเมนู สระไม่ลอย)
 
 ---
+
+### มีอะไรใหม่ใน v2.2.2
+
+* ปรับหน้า Settings และ Dropdown เลือกเวอร์ชัน v2.2.0, v2.2.1 และ v2.2.2 จากล่าสุดไปเก่าสุด
+* ปรับการตรวจอัปเดตและติดตั้ง พร้อมเก็บระบบสำรองและตรวจ SHA-256
+* [รายละเอียดการเผยแพร่ v2.2.2](https://github.com/Pannawath/UntilThen-Thai-Translation/releases/tag/v2.2.2)
 
 ### มีอะไรใหม่ใน v2.2.0
 * ปรับการตัดบรรทัดในบทสนทนา ความคิด และตัวเลือก แก้จุดที่เกมค้างและเกลาข้อความในแชต
