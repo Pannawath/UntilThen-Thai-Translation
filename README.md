@@ -12,8 +12,8 @@
 
 <br>
 
-[![Website Download](https://img.shields.io/badge/WEBSITE_DOWNLOAD-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://pannawath.github.io/UntilThen-Thai-Translation/)
-[![Discord](https://img.shields.io/badge/DISCORD_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hDjNCPaCmu)
+[![Website Download](https://img.shields.io/badge/WEBSITE_DOWNLOAD-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://dongdib.site/)
+[![Discord](https://img.shields.io/badge/DISCORD_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/etDhmGvamP)
 
 
 </div>
@@ -150,7 +150,7 @@
 ## แจ้งปัญหา / ช่องทางติดต่อ
 
 * **แจ้งคำผิดหรือบั๊ก:** [GitHub Issues](https://github.com/Pannawath/UntilThen-Thai-Translation/issues)
-* **Discord ชุมชนผู้เล่น:** [เข้าร่วม Until Then Thai Mod Community](https://discord.gg/hDjNCPaCmu)
+* **Discord ชุมชนผู้เล่น:** [เข้าร่วม Until Then Thai Mod Community](https://discord.gg/etDhmGvamP)
 
 ---
 
